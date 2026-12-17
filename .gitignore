@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Large model weights, datasets, and run outputs
+weights/
+data/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npz
+*.rmm4
+*.mp4
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
